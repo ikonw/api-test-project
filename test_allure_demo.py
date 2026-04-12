@@ -13,8 +13,13 @@ def test_login():
     with allure.step("步骤2：验证响应状态码"):
         assert response.status_code == 200
 
-    with allure.step("步骤3：验证返回数据"):
+    with allure.step("步骤3：验证结构和数据类型"):
         data = response.json()
+        print(data)
+        assert "id" in data
+        assert isinstance(data["id"],int)
+
+    with allure.step("步骤4：验证返回数据"):
         assert data["id"] == 1
         assert data["username"] == "emilys"
         #add
