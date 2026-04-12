@@ -1,8 +1,0 @@
-"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
-"","15316","test_user_status[octocat-200]","","Wed Apr 08 18:54:38 CST 2026","broken","Wed Apr 08 18:54:53 CST 2026","","test_github_api","",""
-"","15318","test_user_status[github-200]","","Wed Apr 08 18:54:53 CST 2026","broken","Wed Apr 08 18:55:08 CST 2026","","test_github_api","",""
-"","12251","test_get_notexist","","Wed Apr 08 18:54:26 CST 2026","broken","Wed Apr 08 18:54:38 CST 2026","","test_github_api","",""
-"","12184","test_get_octocat","","Wed Apr 08 18:54:01 CST 2026","broken","Wed Apr 08 18:54:13 CST 2026","","test_github_api","",""
-"","15321","test_user_status[notexist123456-404]","","Wed Apr 08 18:55:09 CST 2026","broken","Wed Apr 08 18:55:24 CST 2026","","test_github_api","",""
-"","12464","test_login","","Wed Apr 08 18:53:48 CST 2026","broken","Wed Apr 08 18:54:01 CST 2026","","test_allure_demo","",""
-"","12244","test_get_github","","Wed Apr 08 18:54:13 CST 2026","broken","Wed Apr 08 18:54:25 CST 2026","","test_github_api","",""

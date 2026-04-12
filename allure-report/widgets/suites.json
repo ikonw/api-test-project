@@ -1,1 +1,0 @@
-{"total":2,"items":[{"uid":"1733f4c9f988a92becd619285d4ceca5","name":"test_github_api","statistic":{"failed":0,"broken":6,"skipped":0,"passed":0,"unknown":0,"total":6}},{"uid":"888b2304baf3431e8d5dd0d65ecb1851","name":"test_allure_demo","statistic":{"failed":0,"broken":1,"skipped":0,"passed":0,"unknown":0,"total":1}}]}
