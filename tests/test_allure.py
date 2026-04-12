@@ -1,13 +1,13 @@
 import allure
 import pytest
-from utils.api_client import GitHubClient
+from api_client import GitHubClient
 
 @allure.feature("GitHub API")
 @allure.story("用户查询")
 class TestGitHubUser:
 
     @allure.title("查询存在的用户")
-    @allure.serverity(allure.serverity_level.CRITICAL)
+    @allure.severity(allure.severity_level.CRITICAL)
     def test_get_existing_user(self):
         with allure.step("发送GET请求获取用户信息"):
             client = GitHubClient()
